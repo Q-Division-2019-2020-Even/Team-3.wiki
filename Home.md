@@ -12,7 +12,7 @@
 |7. What should be the Maximum limit of notes that can be put?|Maximum of one notes|Constraint|
 |8. What are the other features expecting?|* It should have a detector* It should sense the presence of notes* It should involve safety and security factors|Function|
 |9. How much a machine can cost?|Try to make it within Rs.3000|Constraint|
-|10. Whether machine shoud run on elecriticity or battery?|either elecricity or battery|Objective|
-|11. What is the time durtion to manufacture|2-3 months|Constraint|
-|12. Whether it shoud detect show notification of fake,dammage and torn notes|yes|Function|
-|13. Shoud have digital display|yes|Function|  
+|10. Whether machine should run on electricity or battery?|either electricity or battery|Objective|
+|11. What is the time duration to manufacture|2-3 months|Constraint|
+|12. Whether it should detect show notification of fake,damage and torn notes|yes|Function|
+|13. Should have digital display|yes|Function|  
