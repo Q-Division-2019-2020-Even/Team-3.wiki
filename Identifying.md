@@ -24,4 +24,4 @@
 |3.|It should involve safety and security factors|
 |4.|Notification of fake and damage notes|
 |5.|Digital display|
- 
+|6.|Enter the password while removing the money| 
