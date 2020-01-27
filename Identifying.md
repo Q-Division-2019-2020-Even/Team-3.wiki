@@ -1,11 +1,15 @@
 ##  1.3 Identifying clients object
-|Objectives|
-|-|
-|1. The machine should be semi automatic.|
-|2. The machine should be portable.|
-|3. The machine should be user friendly.|
-|4. The machine should be light weighted and easy to carry.|
-|5. The machine should work on electricity or battery.|
+|Sl.no|Objectives|
+|-|-|
+|1.|The machine should be semi automatic.|
+|2.|The machine should be portable.|
+|3.|The machine should be user friendly.|
+|4.|The machine should be light weighted and easy to carry.|
+|5.|The machine should work on electricity or battery.|
+|6.|It must be interactive|
+|7.|Learn the concept of saving,spending,investing and borrowing|
+|8.|Should not break even when it is thrown|
+|9.|A lock system should get activated when it is tried to open forcibly|
 ## 1.4 Identifying constraints
 |Sl.no|Constraints|
 |-|-|
@@ -25,3 +29,4 @@
 |4.|Notification of fake and damage notes|
 |5.|Digital display|
 |6.|Enter the password while removing the money| 
+|7.|Display the information after every transaction|
