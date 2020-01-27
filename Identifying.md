@@ -6,5 +6,15 @@
 |3. The machine should be user friendly.|
 |4. The machine should be light weighted and easy to carry.|
 |5. The machine should work on electricity or battery.|
+## 1.4 Identifying constraints
+|Sl.no|Constraints|
+|-|-|
+|1.|Machine should be semi-automatic|
+|2.|machine should be portable|
+|3.|Size of the machine|
+|4.|Maximum weight of the machine|
+|5.|Maximum amount of notes that can be put once|
+|6.|Cost of the machine|
+|7.|Time duration for manufacture of machine|
 
  
