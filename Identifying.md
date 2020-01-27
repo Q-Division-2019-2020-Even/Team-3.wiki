@@ -19,8 +19,9 @@
 ## 1.5 Establish functions
 |Sl.no|Functions|
 |-|-|
-|1.|
-|
-|
-|
+|1.|It should have a detector|
+|2.|It should sense the presence of notes|
+|3.|It should involve safety and security factors|
+|4.|Notification of fake and damage notes|
+|5.|Digital display|
  
