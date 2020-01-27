@@ -16,5 +16,11 @@
 |5.|Maximum amount of notes that can be put once|
 |6.|Cost of the machine|
 |7.|Time duration for manufacture of machine|
-
+## 1.5 Establish functions
+|Sl.no|Functions|
+|-|-|
+|1.|
+|
+|
+|
  
