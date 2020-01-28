@@ -32,3 +32,5 @@
 |6.|it should take the password while removing the money| 
 |7.|Display the information after every transaction|
 |8.|It should count the notes|
+## Problem Definition:
+  Design a semi-automatic note-counting piggy bank which is user-friendly and accurate,should be portable and easy to carry,light-weighted and volume must not exceed more than 1 cu.ft. Budget to build must not exceed Rs.3000,should work on either on electricity or battery,should work for either for 2 hours continuously.it should show the notification for torn notes and count only one note at a time.It should involve digital display.
