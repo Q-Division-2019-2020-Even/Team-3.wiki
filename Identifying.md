@@ -13,13 +13,14 @@
 ## 1.4 Identifying constraints
 |Sl.no|Constraints|
 |-|-|
-|1.|Machine should be semi-automatic|
-|2.|machine should be portable|
-|3.|Size of the machine|
-|4.|Maximum weight of the machine|
-|5.|Maximum amount of notes that can be put once|
-|6.|Cost of the machine|
-|7.|Time duration for manufacture of machine|
+|1.|Machine should count only one note|
+|2.|Machine should work for two hours continuously|
+|3.|Size of the machine must be 1 cu.ft|
+|4.|Machine should be durable for 8-10 uses|
+|5.|Only one note can be put once|
+|6.|Cost of the machine must be less than Rs.3000|
+|7.|It should be made of non-toxic materials|
+|8.|It should be manufactured within 2-3 months|
 ## 1.5 Establish functions
 |Sl.no|Functions|
 |-|-|
@@ -28,5 +29,6 @@
 |3.|It should involve safety and security factors|
 |4.|Notification of fake and damage notes|
 |5.|Digital display|
-|6.|Enter the password while removing the money| 
+|6.|it should take the password while removing the money| 
 |7.|Display the information after every transaction|
+|8.|It should count the notes|
