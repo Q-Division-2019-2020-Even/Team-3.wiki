@@ -1,0 +1,7 @@
+# TEAM MEMBERS
+|Sl.no|Roll.no|Name|USN|
+|-|-|-|-|
+|1|1701|Chirag T|01FE19BCS280|
+|2|1709|M Fouzan|01FE19BCS289|
+|3|1728|Nivedita L|01FE19BEE090|
+|4|1734|Kavya M|01FE19BEE096| 
