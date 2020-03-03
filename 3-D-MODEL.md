@@ -33,5 +33,8 @@
 ## ASSEMBLY 2
 ![ASSEMBLY 2](https://raw.githubusercontent.com/Q-Division-2019-2020-Even/Team-3/42f5b3af526b23c37fa6eb0f5d5e3682f6d8a133/Assembled%202.png)
 
+## ASSEMBLY 1
+![ASSEMBLY 1](https://github.com/Q-Division-2019-2020-Even/Team-3/blob/master/Assembled%201.png?raw=true)
+
 
 
