@@ -1,1 +1,3 @@
+## 
+ SERVO MOTOR PART-1
 ![Servo motor 1](https://raw.githubusercontent.com/Q-Division-2019-2020-Even/Team-3/42f5b3af526b23c37fa6eb0f5d5e3682f6d8a133/Servo%20motor%20part%202.png)
