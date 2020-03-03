@@ -16,3 +16,7 @@
 ## DC MOTOR
 
 ![DC MOTOR](https://raw.githubusercontent.com/Q-Division-2019-2020-Even/Team-3/42f5b3af526b23c37fa6eb0f5d5e3682f6d8a133/DC%20motor.png)
+
+
+## FRONT PLATE
+![FRONT PLATE(https://raw.githubusercontent.com/Q-Division-2019-2020-Even/Team-3/42f5b3af526b23c37fa6eb0f5d5e3682f6d8a133/Front%20plate.png))
