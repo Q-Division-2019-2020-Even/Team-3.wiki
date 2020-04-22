@@ -98,9 +98,9 @@ void loop() {
 
      }
 
-     Serial.print("Total amount is\n");
+     led.print("Total amount is\n");
 
-     Serial.println(sum);
+     led.println(sum);
 
      //Total amount is counted
 
