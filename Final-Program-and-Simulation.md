@@ -205,3 +205,7 @@ void loop()
   Serial.println(sum);
 
 }
+
+## Simulation
+
+https://www.tinkercad.com/things/78pZpLrOda3-mighty-jofo/editel?sharecode=upftY9bvVPZFc-ULDBx2l60YHmO9iwstKMxzRysBKPw
