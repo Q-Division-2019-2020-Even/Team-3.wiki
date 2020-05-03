@@ -210,4 +210,3 @@ void loop()
 
 https://www.tinkercad.com/things/78pZpLrOda3-mighty-jofo/editel?sharecode=upftY9bvVPZFc-ULDBx2l60YHmO9iwstKMxzRysBKPw
 
-[viedo of working](92ab3ef6-7bdc-4bda-a762-3954dd7e6cdf.webm)
